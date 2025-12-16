@@ -1,0 +1,119 @@
+body
+{
+    background-color: #f7f2f2;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar-nav .nav-link.active {
+  font-weight: 600;
+}
+
+.dropdown-menu {
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.content-container {
+    padding: 20px;
+    background-color: #f8f8f8;
+    min-height: 500px;
+}
+.datatable-placeholder {
+    min-height: 400px;
+    background-color: #e8e8e8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    color: #555;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.tab-header {
+    background-color: #00bcd4;
+    padding: 15px 25px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 5px 5px 0 0;
+}
+.nav-tabs .nav-link {
+    background-color: #00acc1;
+    color: white;
+    margin-right: 5px;
+    border: none;
+    border-radius: 5px 5px 0 0;
+}
+.nav-tabs .nav-link.active {
+    background-color: #00838f;
+    font-weight: bold;
+}
+.card-custom {
+    background-color: #00acc1;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+}
+.btn-tambah {
+    background-color: #d81b60;
+    color: white;
+    font-weight: 500;
+    border-radius: 8px;
+}
+.btn-tambah:hover {
+    background-color: #ad1457;
+}
+.table thead {
+    background-color: #00acc1;
+    color: #fff;
+}
+.table tbody tr:hover {
+    background-color: #e0f7fa;
+    transition: 0.3s;
+}
+
+.chart-box {
+    background-color: #ddd;
+    border-radius: 10px;
+    height: 300px;
+    padding:0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+/* footer */
+.footer-custom {
+    border-top: 1px solid #ccc;
+    padding: 10px 0;
+    font-size: 0.85rem;
+    color: #666;
+    background-color: #f8f8f8;
+}
+
+.print-tooltip {
+  --bs-tooltip-bg: var(--bd-violet-bg);
+  --bs-tooltip-color: var(--bs-white);
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #printTable, #printTable * {
+    visibility: visible !important;
+  }
+
+  #printTable {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: white;
+  }
+}
